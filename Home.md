@@ -7,7 +7,7 @@ https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/w
 
 
 # My Topic Title
-## My topic subtitle
+
 Here comes my text. The next one is a set of steps:
 1. Step 1.
 2. Step 2....
@@ -17,6 +17,7 @@ Here comes my text. The next one is a set of steps:
 1. 
 1. 
 
+## My topic subtitle
 > text for a quote 
 
 | col1 | col2| col3 |
